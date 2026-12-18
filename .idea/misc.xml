@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/William 25T03 Sems 3/Pemrograman Mobile/KarirPro/app/src/main/res/drawable/bg_badge_amber.xml" value="0.1" />
+        <entry key="..\:/William 25T03 Sems 3/Pemrograman Mobile/KarirPro/app/src/main/res/drawable/bg_badge_blue.xml" value="0.1" />
+        <entry key="..\:/William 25T03 Sems 3/Pemrograman Mobile/KarirPro/app/src/main/res/drawable/bg_badge_emerald.xml" value="0.1" />
+        <entry key="..\:/William 25T03 Sems 3/Pemrograman Mobile/KarirPro/app/src/main/res/drawable/bg_badge_purple.xml" value="0.1" />
+        <entry key="..\:/William 25T03 Sems 3/Pemrograman Mobile/KarirPro/app/src/main/res/drawable/bg_circle_avatar.xml" value="0.1" />
+        <entry key="..\:/William 25T03 Sems 3/Pemrograman Mobile/KarirPro/app/src/main/res/drawable/bg_pulse_ring.xml" value="0.1" />
+        <entry key="..\:/William 25T03 Sems 3/Pemrograman Mobile/KarirPro/app/src/main/res/drawable/bg_step_active.xml" value="0.1" />
+        <entry key="..\:/William 25T03 Sems 3/Pemrograman Mobile/KarirPro/app/src/main/res/drawable/bg_step_done.xml" value="0.1" />
+        <entry key="..\:/William 25T03 Sems 3/Pemrograman Mobile/KarirPro/app/src/main/res/drawable/bg_step_pending.xml" value="0.1" />
+        <entry key="..\:/William 25T03 Sems 3/Pemrograman Mobile/KarirPro/app/src/main/res/layout/activity_auth.xml" value="0.14130434782608695" />
+        <entry key="..\:/William 25T03 Sems 3/Pemrograman Mobile/KarirPro/app/src/main/res/layout/activity_main.xml" value="0.14130434782608695" />
+        <entry key="..\:/William 25T03 Sems 3/Pemrograman Mobile/KarirPro/app/src/main/res/layout/bottom_sheet_create_job.xml" value="0.21019900497512436" />
+        <entry key="..\:/William 25T03 Sems 3/Pemrograman Mobile/KarirPro/app/src/main/res/layout/bottom_sheet_hrd_applicants.xml" value="0.1" />
+        <entry key="..\:/William 25T03 Sems 3/Pemrograman Mobile/KarirPro/app/src/main/res/layout/bottom_sheet_job_detail.xml" value="0.14130434782608695" />
+        <entry key="..\:/William 25T03 Sems 3/Pemrograman Mobile/KarirPro/app/src/main/res/layout/bottom_sheet_tracking_animation.xml" value="0.1" />
+        <entry key="..\:/William 25T03 Sems 3/Pemrograman Mobile/KarirPro/app/src/main/res/layout/item_job.xml" value="0.14130434782608695" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="Android Studio default JDK" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>
